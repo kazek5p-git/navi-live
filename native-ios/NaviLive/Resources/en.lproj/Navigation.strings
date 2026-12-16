@@ -162,3 +162,7 @@
 "arrival.message" = "Navi Live marked this route as complete.";
 "arrival.section.destination" = "Completed destination";
 "arrival.action.done" = "Done";
+
+"navigation.api.invalid_url" = "Invalid URL.";
+"navigation.api.no_route" = "No route found.";
+"navigation.api.bad_response" = "Unexpected server response.";

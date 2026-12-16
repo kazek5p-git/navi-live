@@ -48,10 +48,10 @@
 "route.follow_default" = "Следуйте подсказкам маршрута.";
 "heading.title" = "Установить направление";
 "heading.destination" = "Пункт назначения";
-"heading.instruction.rotate_right" = "Поверните телефон немного вправо, чтобы он был направлен вдоль вашего маршрута.";
-"heading.instruction.aligned" = "Направление совмещено. Можно начинать движение.";
+"heading.instruction.rotate_right" = "Слегка поверните телефон вправо, пока он не будет направлен вдоль маршрута.";
+"heading.instruction.aligned" = "Телефон направлен вдоль маршрута. Можно начинать движение.";
 "heading.status.aligning" = "Проверьте начальное направление перед тем, как начать идти.";
-"heading.status.aligned" = "Направление совмещено.";
+"heading.status.aligned" = "Телефон направлен вдоль маршрута.";
 "heading.action.check" = "Проверить ориентацию";
 "heading.action.start" = "Начать движение";
 "heading.action.skip" = "Пока пропустить";
@@ -163,3 +163,7 @@
 "assistant.quality.issue.missing_maneuver" = "Шагов маршрута без полных данных о манёвре: %d.";
 "assistant.quality.issue.close_opposite" = "Близких пар поворотов в противоположных направлениях: %d.";
 "heading.instruction.rotate_left" = "Слегка поверните телефон влево, пока он не будет направлен вдоль маршрута.";
+
+"navigation.api.invalid_url" = "Некорректный адрес сервиса.";
+"navigation.api.no_route" = "Маршрут не найден.";
+"navigation.api.bad_response" = "Сервер вернул неожиданный ответ.";

@@ -1028,20 +1028,7 @@ final class AppModel: ObservableObject {
       return
     }
     if let backupError = error as? NaviLiveBackupError {
-      let key: String
-      switch backupError {
-      case .emptyFile:
-        key = "settings.backup.status.empty_file"
-      case .invalidFile:
-        key = "settings.backup.status.invalid_file"
-      case .noContent:
-        key = "settings.backup.status.no_content"
-      case .newerSchema:
-        key = "settings.backup.status.newer_version"
-      case .unsupportedApp:
-        key = "settings.backup.status.wrong_app"
-      }
-      setBackupStatus(key, announce: false)
+      setBackupStatus(backupError.statusKey, announce: false)
     } else {
       setBackupStatus("settings.backup.status.import_failed", announce: false)
     }

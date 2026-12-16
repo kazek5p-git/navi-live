@@ -8,11 +8,11 @@ enum NavigationAPIError: LocalizedError {
   var errorDescription: String? {
     switch self {
     case .invalidURL:
-      return "Invalid URL."
+      return L10n.text("navigation.api.invalid_url", table: .navigation)
     case .noRoute:
-      return "No route found."
+      return L10n.text("navigation.api.no_route", table: .navigation)
     case .badResponse:
-      return "Unexpected server response."
+      return L10n.text("navigation.api.bad_response", table: .navigation)
     }
   }
 }

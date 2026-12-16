@@ -9,19 +9,23 @@ enum NaviLiveBackupError: LocalizedError, Equatable {
   case newerSchema
   case unsupportedApp
 
-  var errorDescription: String? {
+  var statusKey: String {
     switch self {
     case .emptyFile:
-      return "Wybrany plik backupu jest pusty."
+      return "settings.backup.status.empty_file"
     case .invalidFile:
-      return "Wybrany plik nie jest prawidłowym backupem Navi Live."
+      return "settings.backup.status.invalid_file"
     case .noContent:
-      return "Wybrany backup nie zawiera danych do przywrócenia."
+      return "settings.backup.status.no_content"
     case .newerSchema:
-      return "Ten backup został utworzony w nowszej wersji Navi Live."
+      return "settings.backup.status.newer_version"
     case .unsupportedApp:
-      return "Ten plik nie jest backupem Navi Live."
+      return "settings.backup.status.wrong_app"
     }
+  }
+
+  var errorDescription: String? {
+    L10n.text(statusKey, table: .settings)
   }
 }
 

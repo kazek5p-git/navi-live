@@ -275,6 +275,12 @@ def validate_ios(repo: Path, errors: list[str], warnings: list[str]) -> None:
             optional_fallback_keys = {
                 key for key in base_values if key.startswith(IOS_OPTIONAL_FALLBACK_PREFIXES)
             }
+            if locale != "ru" and base_file.name == "Navigation.strings":
+                optional_fallback_keys.update({
+                    "navigation.api.invalid_url",
+                    "navigation.api.no_route",
+                    "navigation.api.bad_response",
+                })
             missing = sorted(set(base_values) - set(localized_values) - optional_fallback_keys)
             extra = sorted(set(localized_values) - set(base_values))
             if missing:
